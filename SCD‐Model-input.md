@@ -1,7 +1,5 @@
 # Behavior Changes
 
-Socio-cognitive Model (SCD-Model) is a delegation model for simulating task delegation tasks. One of the features is to support the DS-net structure as input to represent the delegation chains created by the agents as they sub-delegate tasks to each other. The scdModel also allows the simulation of dynamic environments where the agents can change their behavior over time. These changes occur based on the dependence relations established in the input DS-nets.
-
 During a simulation, along the iterations, an agent can suffer behavior changes from an good behavior to a bad behavior, and vice-versa. The behavior changes affect the estimation accuracy of the agents and their failure likelihood. Thus, an good-behavior agent can provide a high estimation accuracy and a low failure likelihood. In contrast, a bad-behavior agent tends to make inaccurate estimations about its performance and is likely to fail while executing a task due to its high failure likelihood.
 
 We provide two examples of dynamic environments for simulation. The first is a DS-net built from a tree network topology, presented in Figure 1. On the other hand, the second DS-net is a structure built from random network topology, shown in Figure 2. 
