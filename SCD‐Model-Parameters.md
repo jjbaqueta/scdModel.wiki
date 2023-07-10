@@ -1,6 +1,6 @@
-The simulator allows the configuration of several input parameters, which are defined through a JSON file at: <em>scdModel/inputs/conf/simulator_config.json</em>. 
+The simulator allows the configuration of several input parameters, which are defined through a JSON file at: https://github.com/jjbaqueta/scdModel/blob/main/inputs/config/simulator_config.json.
 
-The following is the complete list of input parameters that can be configured:
+The complete list of input parameters is presented in the following:
 
 <dl>
   <dt>numberOfIterations</dt>
