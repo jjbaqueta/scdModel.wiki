@@ -1,8 +1,11 @@
 # Behavior Changes
 
-During a simulation, along the iterations, an agent can suffer behavior changes from an good behavior to a bad behavior, and vice-versa. The behavior changes affect the estimation accuracy of the agents and their failure likelihood. Thus, an good-behavior agent can provide a high estimation accuracy and a low failure likelihood. In contrast, a bad-behavior agent tends to make inaccurate estimations about its performance and is likely to fail while executing a task due to its high failure likelihood.
+During a simulation, along the iterations, an agent can suffer behavior changes from an good behavior to a bad behavior, and vice-versa. The behavior changes affect the estimation accuracy of the agents and their failure likelihood. A good-behavior agent provides a high estimation accuracy and a low failure likelihood. In contrast, a bad-behavior agent tends to make inaccurate estimations about its performance and is likely to fail while executing a task due to its high failure likelihood.
 
-We provide two examples of dynamic simulation environments composed of 85 agents. The agents can interact with one another to delegate or execute tasks. The first is a DS-net built from a tree network topology, presented in Figure 1. On the other hand, the second DS-net is a structure built from random network topology, shown in Figure 2. 
+We provide two examples of dynamic environments for simulation. Both are composed of 85 agents that are connected through a DS-net. These examples are available at:
+https://github.com/jjbaqueta/scdModel/tree/main/DSNet_examples
+
+In particular, the agents can interact with one another to delegate or execute tasks. The first example is a DS-net built from a tree network topology, presented in Figure 1. On the other hand, the second example is a DS-net built from random network topology, shown in Figure 2. 
 
 ![DS-net structure based on a tree network topology.](https://github.com/jjbaqueta/scdModel/blob/main/treeDSNet.png)
 **Figure 1**: DS-net structure based on a _tree network topology_.
