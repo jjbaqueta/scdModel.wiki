@@ -1,1 +1,1 @@
-Welcome to the scdModel wiki!
+Socio-cognitive Model (SCD-Model) is a delegation model for simulating task delegation tasks. One of the features is to support the DS-net structure as input to represent the delegation chains created by the agents as they sub-delegate tasks to each other. The scdModel also allows the simulation of dynamic environments where the agents can change their behavior over time. These changes occur based on the dependence relations established in the input DS-nets.
