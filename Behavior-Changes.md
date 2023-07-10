@@ -1,5 +1,3 @@
-# Behavior Changes
-
 During a simulation, along the iterations, an agent can suffer behavior changes from an good behavior to a bad behavior, and vice-versa. The behavior changes affect the estimation accuracy of the agents and their failure likelihood. A good-behavior agent provides a high estimation accuracy and a low failure likelihood. In contrast, a bad-behavior agent tends to make inaccurate estimations about its performance and is likely to fail while executing a task due to its high failure likelihood.
 
 We provide two examples of dynamic environments for simulation. Both are composed of 85 agents that are connected through a DS-net. These examples are available at:
