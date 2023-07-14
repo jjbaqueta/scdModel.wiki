@@ -26,7 +26,7 @@ Both the DS-nets admit the agents to perform behavior changes over time. Such ch
 **Figure 3**: Behavior changes considering the tree network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/treeDSNetOverTime.png">image</a>).
 
 <p align="center">
-<img src="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNetOverTime.png" width=55% height=55%/>
+<img src="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNetOverTime.png" width=60% height=60%/>
 </p>
 
 **Figure 4**: Behavior changes considering the random network topology: (a) first change stage, (b) last change stage, and (c) agents that will change their behavior over time (<a href="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNetOverTime.png">image</a>).
