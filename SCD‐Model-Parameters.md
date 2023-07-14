@@ -36,10 +36,10 @@ This page presents some details about the parameters that can be configured to s
   <dd> Algorithm for managing the trade-off between exploitation and exploration, when the probability of exploration is 1, means that a given agent will choose its partners randomly, whereas 0 indicates that the agent will select the partners that have produced the best rewards so far:
        <ul>
            <li>
-                <em>STATIC_EGREEDY</em>: the probability of exploration is constant, defined by a random value between 0.1 and 0.05;
+                <em>STATIC_EGREEDY</em>: the probability of exploration is constant, defined by a random value between 0.1 and 0.05 (<a href="https://medium.com/analytics-vidhya/multi-armed-bandits-part-1-epsilon-greedy-algorithm-with-python-code-534b9e2abc9">Epsilon-Greedy Algorithm</a>);
            </li>
            <li>
-                <em>DYNAMIC_EGREEDY</em>: the probability of exploration decreases over time as the agent interacts with their partners, starting at 0.5 and reducing linearly based on the number of interactions between the agent and a given partner;
+                <em>DYNAMIC_EGREEDY</em>: the probability of exploration decreases over time as the agent interacts with their partners, starting at 0.5 and reducing linearly based on the number of interactions between the agent and a given partner (<a href="https://medium.com/analytics-vidhya/multi-armed-bandits-part-1-epsilon-greedy-algorithm-with-python-code-534b9e2abc9">Epsilon-Greedy Algorithm</a>);
            </li>
            <li>
                 <em>UCB</em>: the probability of exploration is controlled through the confidence interval of the algorithm <a href="https://towardsdatascience.com/multi-armed-bandits-upper-confidence-bound-algorithms-with-python-code-a977728f0e2d">Upper Confidence Bound (UCB)</a>.
