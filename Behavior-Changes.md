@@ -8,25 +8,25 @@ As the agents interact with one another, they can suffer behavior changes from g
 
 In this DS-net, the agents' connections are established based on a tree structure, as presented in Figure 1.
 
-![DS-net structure based on a tree network topology.](https://github.com/jjbaqueta/scdModel/blob/main/treeDSNet.png)
-**Figure 1**: DS-net structure based on a tree network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/treeDSNet.png">image</a>).
+![DS-net structure based on a tree network topology.](https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/treeDSNet/treeDSNet.png)
+**Figure 1**: DS-net structure based on a tree network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/treeDSNet/treeDSNet.png">image</a>).
 
 ### Random Network Topology
 
 In this case, the agents' connections are established based on a random network structure, as presented in Figure 2.
 
-![DS-net structure based on a random network topology.](https://github.com/jjbaqueta/scdModel/blob/main/randomDSNet.png)
-**Figure 2**: DS-net structure based on a random network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNet.png">image</a>).
+![DS-net structure based on a random network topology.](https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/randomDSNet/randomDSNet.png)
+**Figure 2**: DS-net structure based on a random network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/randomDSNet/randomDSNet.png">image</a>).
 
 ### Agents' behavior
 
 Both the DS-nets admit the agents to perform behavior changes over time. Such changes are graduate, changing the agents' behavior over the interaction with the partners. In particular, as shown in Figure 3 and Figure 4, for tree topology and random network topology, respectively, the behavior changes are performed in stages, where the first stage denotes the initial behavior of the agents when the simulation starts, and the last stage indicates the final behavior assumed by the agents before the simulation ends. Note that an agent can begin a simulation by taking a good behavior and ending the simulation with a bad behavior, starting the simulation with a bad behavior and ending with a good behavior, or keeping a constant behavior over time.
 
-![Behavior changes considering the tree network topology.](https://github.com/jjbaqueta/scdModel/blob/main/treeDSNetOverTime.png)
-**Figure 3**: Behavior changes considering the tree network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/treeDSNetOverTime.png">image</a>).
+![Behavior changes considering the tree network topology.](https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/treeDSNet/treeDSNetOverTime.png)
+**Figure 3**: Behavior changes considering the tree network topology (<a href="https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/treeDSNet/treeDSNetOverTime.png">image</a>).
 
 <p align="center">
-<img src="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNetOverTime.png" width=60% height=60%/>
+<img src="https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/randomDSNet/randomDSNetOverTime.png" width=60% height=60%/>
 </p>
 
-**Figure 4**: Behavior changes considering the random network topology: (a) first change stage, (b) last change stage, and (c) agents that will change their behavior over time (<a href="https://github.com/jjbaqueta/scdModel/blob/main/randomDSNetOverTime.png">image</a>).
+**Figure 4**: Behavior changes considering the random network topology: (a) first change stage, (b) last change stage, and (c) agents that will change their behavior over time (<a href="https://github.com/jjbaqueta/scdModel/blob/main/DSNet_examples/randomDSNet/randomDSNetOverTime.png">image</a>).
