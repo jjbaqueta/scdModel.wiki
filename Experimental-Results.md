@@ -1,0 +1,1 @@
+This page presents the results obtained from some experiments conducted using our Social-Cognitive Dependence Model (SCD-Model) simulator.
