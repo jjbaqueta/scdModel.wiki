@@ -1,4 +1,4 @@
-# Delegators' Performance in Simulation - Simulation Run 1
+# Delegators' Performance in Simulation - Run 1
 ## Delegators' Success Rate Average
 ![](https://github.com/jjbaqueta/scdModel/blob/main/simulationResults/randomNetwork/run1/successRate.png)
 ![](https://github.com/jjbaqueta/scdModel/blob/main/simulationResults/randomNetwork/run1/successRateBox.png)
